@@ -1,0 +1,11 @@
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\WarCardGameGUI\WarCardGameGUI\bin\Debug\WarCardGameGUI.exe.config
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\WarCardGameGUI\WarCardGameGUI\bin\Debug\WarCardGameGUI.exe
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\WarCardGameGUI\WarCardGameGUI\bin\Debug\WarCardGameGUI.pdb
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\WarCardGameGUI\WarCardGameGUI\obj\Debug\WarCardGameGUI.csproj.AssemblyReference.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\WarCardGameGUI\WarCardGameGUI\obj\Debug\WarCardGameGUI.csproj.SuggestedBindingRedirects.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\WarCardGameGUI\WarCardGameGUI\obj\Debug\WarCardGameGUI.Form1.resources
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\WarCardGameGUI\WarCardGameGUI\obj\Debug\WarCardGameGUI.Properties.Resources.resources
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\WarCardGameGUI\WarCardGameGUI\obj\Debug\WarCardGameGUI.csproj.GenerateResource.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\WarCardGameGUI\WarCardGameGUI\obj\Debug\WarCardGameGUI.csproj.CoreCompileInputs.cache
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\WarCardGameGUI\WarCardGameGUI\obj\Debug\WarCardGameGUI.exe
+C:\Users\AndSte127.STUDENT\OneDrive - Berks Career & Technology Center\a_stein\WarCardGameGUI\WarCardGameGUI\obj\Debug\WarCardGameGUI.pdb
